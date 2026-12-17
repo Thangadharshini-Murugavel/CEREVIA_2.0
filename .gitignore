@@ -1,0 +1,10 @@
+# Java compiled files
+*.class
+
+# Eclipse generated output
+bin/
+
+# Git environment files
+.env
+.env.*
+*.local
